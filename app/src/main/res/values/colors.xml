@@ -1,0 +1,5 @@
+<resources>
+    <color name="zone_basic">#2196F3</color>        <!-- blue -->
+    <color name="zone_intermediate">#4CAF50</color> <!-- green -->
+    <color name="zone_advanced">#FF9800</color>     <!-- orange -->
+</resources>
